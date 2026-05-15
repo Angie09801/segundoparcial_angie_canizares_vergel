@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicio de Mantenimiento de Computadores - Segundo Parcial</title>
+</head>
+<body>
+
+    <header>
+        <h1>Mantenimiento de Computadores Procaña</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios-tabla">Nuestros Servicios</a></li>
+                <li><a href="#formulario-contacto">Solicitar Servicio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        
+        <section>
+            <h2>Información General</h2>
+            <p>Ofrecemos servicio técnico en mantenimiento preventivo y correctivo de computadores.</p>
+            
+            <div>
+                <img src="foto_1.avif"alt="Técnico revisando hardware de una laptop">
+                <img src="foto_2.jpg" alt="Limpieza interna de ventiladores de PC">
+                <img src="foto_3.webp" alt="Herramientas para el mantenimiento">
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="servicios-tabla">
+            <h2>Tabla de Servicios y Costos</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Servicio</th>
+                        <th>Descripción</th>
+                        <th>Tiempo estimado</th>
+                        <th>Valor aproximado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Limpieza Preventiva</td>
+                        <td>Remoción de polvo y aplicación de aire comprimido.</td>
+                        <td>1 hora</td>
+                        <td>$40.000</td>
+                    </tr>
+                    <tr>
+                        <td>Cambio de Pasta Térmica</td>
+                        <td>Aplicación de compuesto térmico de alta calidad.</td>
+                        <td>45 min</td>
+                        <td>$35.000</td>
+                    </tr>
+                    <tr>
+                        <td>Optimización de Software</td>
+                        <td>Eliminación de archivos temporales y virus.</td>
+                        <td>2 horas</td>
+                        <td>$50.000</td>
+                    </tr>
+                    <tr>
+                        <td>Instalación de S.O.</td>
+                        <td>Formateo e instalación de Windows o Linux.</td>
+                        <td>4 horas</td>
+                        <td>$80.000</td>
+                    </tr>
+                    <tr>
+                        <td>Respaldo de Datos</td>
+                        <td>Copia de seguridad de archivos importantes.</td>
+                        <td>3 horas</td>
+                        <td>$60.000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <aside>
+            <h3>Recursos Multimedia</h3>
+            <p>Aprende más sobre el cuidado de tus equipos:</p>
+            <p>Visita este video: <a href="https://youtu.be/SRFvGeLt18I?list=PLZxz8Tv7Em0I5HyfOyqlmnyQRQiu9FmN6">Consejos de Mantenimiento</a></p>
+            
+            <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YpS8Vf5NqQ0" title="Video de soporte" frameborder="0" allowfullscreen></iframe>
+            
+        </aside>
+
+        <hr>
+
+        <section id="formulario-contacto">
+            <h2>Formulario de Solicitud</h2>
+            <form action="#">
+                <label for="nombre">Nombre Completo:</label><br>
+                <input type="text" id="nombre" name="nombre" required minlength="10"><br><br>
+
+                <label for="correo">Correo Electrónico:</label><br>
+                <input type="email" id="correo" name="correo" required><br><br>
+
+                <label for="equipo">Tipo de equipo:</label><br>
+                <input type="text" id="equipo" name="equipo" placeholder="Ej: Portátil, PC Escritorio" required><br><br>
+
+                <label for="falla">Tipo de falla:</label><br>
+                <input type="text" id="falla" name="falla" required><br><br>
+
+                <label for="urgencia">Nivel de Urgencia (1 al 5):</label><br>
+                <input type="number" id="urgencia" name="urgencia" min="1" max="5" required><br><br>
+
+                <label for="descripcion">Descripción del problema:</label><br>
+                <textarea id="descripcion" name="descripcion" maxlength="250" placeholder="Escriba aquí..."></textarea><br><br>
+
+                <button type="submit">Enviar Solicitud</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Segundo Parcial - Mantenimiento de Computadores</p>
+        <p>Nombre: Angie Lorena Cañizares</p>
+    </footer>
+
+</body>
+</html>
